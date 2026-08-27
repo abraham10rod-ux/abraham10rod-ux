@@ -7,7 +7,7 @@
 
 
 
-<h1 align="center">Yo soy<a href="https://github.com/abraham10rod-ux">Abraham Rodriguez<a><img src="https://github.com/Kathryn-Jie/Kathryn-Jie/blob/main/wave.gif" width="60px"/></h1>
+<h1 align="center">Yo soy <a href="https://github.com/abraham10rod-ux">Abraham Rodriguez<a><img src="https://github.com/Kathryn-Jie/Kathryn-Jie/blob/main/wave.gif" width="60px"/></h1>
 <Br>
 
 
